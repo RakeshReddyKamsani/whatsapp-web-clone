@@ -1,0 +1,18 @@
+*{box-sizing:border-box;font-family:Inter, Arial, sans-serif}
+.app{display:flex;height:100vh}
+.sidebar{width:280px;border-right:1px solid #ddd;padding:12px;overflow:auto}
+.chat-list{margin-top:8px}
+.chat-item{padding:10px;border-radius:8px;cursor:pointer;margin-bottom:6px}
+.chat-item:hover{background:#f5f5f5}
+.chat-name{font-weight:600}
+.chat-last{font-size:13px;color:#666}
+.chat-area{flex:1;display:flex;flex-direction:column}
+.messages{flex:1;padding:16px;overflow:auto;background:#e5ddd5}
+.bubble{max-width:70%;padding:10px;border-radius:10px;margin-bottom:8px}
+.bubble.me{margin-left:auto;background:#dcf8c6}
+.bubble.them{margin-right:auto;background:#fff}
+.bubble-text{font-size:14px}
+.bubble-meta{font-size:11px;color:#666;margin-top:6px;text-align:right}
+.compose{display:flex;padding:10px;border-top:1px solid #ddd}
+.compose input{flex:1;padding:8px;border:1px solid #ccc;border-radius:6px;margin-right:8px}
+.compose button{padding:8px 12px;border:none;border-radius:6px;background:#25D366;color:#fff}

@@ -1,0 +1,9 @@
+Place the provided sample webhook JSON files into the folder `server/payloads/`. The included `process_payloads.js` will read `.json` files from that directory and insert/update messages in the MongoDB collection `whatsapp.processed_messages`.
+
+Example:
+- server/payloads/01-inbound.json
+- server/payloads/02-status-delivered.json
+- etc.
+
+Run:
+node process_payloads.js
